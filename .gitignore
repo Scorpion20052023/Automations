@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+
+# Job Screener temporary files and outputs
+temp_resumes/
+screening_report_output.txt
+sample_data.json
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Media Files
+Videos/
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
